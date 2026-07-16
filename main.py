@@ -30,7 +30,7 @@ class TicketErrorResponse(BaseModel):
 @app.get("/health")
 def health_check():
     print("health is foiiiineeee")
-    return {"status": "okaiiiii"}
+    return {"status": "health is okaiiiii"}
 
 @app.post("/classify", response_model=TicketResponse)
 def classify_ticket(ticket_request: TicketRequest, db: Session = Depends(get_db)):

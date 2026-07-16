@@ -2,6 +2,16 @@ from model import call_model
 
 VALID_CATEGORIES = {"Billing", "Technical", "Account", "Feature Request", "Other", "Needs Clarification"}
 VALID_PRIORITIES = {"High", "Medium", "Low"}
+VALID_TEAMS = {"Billing Support", "Tech Support", "Account Management", "Product", "General Support"}
+
+CATEGORY_TEAM_MAP = {
+    "Billing": "Billing Support",
+    "Technical": "Tech Support",
+    "Account": "Account Management",
+    "Feature Request": "Product",
+    "Other": "General Support",
+    "Needs Clarification": "General Support",
+}
 
 REQUIRED_KEYS = {"category", "priority", "assigned_team", "confidence", "reasoning"}
 
@@ -24,6 +34,9 @@ def classify(ticket_text: str) -> dict:
 
     if result["priority"] not in VALID_PRIORITIES:
         result["priority"] = "Medium"
+
+    if result["assigned_team"] not in VALID_TEAMS:
+        result["assigned_team"] = CATEGORY_TEAM_MAP[result["category"]]
 
     return result
 

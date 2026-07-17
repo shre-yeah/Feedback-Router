@@ -6,3 +6,6 @@ requests
 sqlalchemy
 psycopg2-binary
 python-dotenv
+python-jose[cryptography]
+bcrypt
+pytest

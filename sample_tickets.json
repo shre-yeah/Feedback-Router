@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "text": "I was charged $49.99 twice for my monthly subscription. This is the second time this month. Please refund the duplicate charge immediately.",
+    "category_hint": "Billing"
+  },
+  {
+    "id": 2,
+    "text": "Can't log in to my account. I enter my password correctly but it says 'Invalid credentials'. I haven't changed my password in months.",
+    "category_hint": "Account"
+  },
+  {
+    "id": 3,
+    "text": "The mobile app crashes immediately when I try to open it. I'm on iOS 17.2. This is really frustrating!",
+    "category_hint": "Technical"
+  },
+  {
+    "id": 4,
+    "text": "Your documentation is terrible and doesn't explain how to use the API. We need better examples.",
+    "category_hint": "Documentation"
+  },
+  {
+    "id": 5,
+    "text": "URGENT!!! My payment method is showing as declined but I was STILL charged! This is ridiculous! I need this fixed ASAP!!!",
+    "category_hint": "Billing"
+  },
+  {
+    "id": 6,
+    "text": "broken",
+    "category_hint": "Needs Clarification"
+  },
+  {
+    "id": 7,
+    "text": "Would it be possible to add dark mode to the interface? Many users have asked for this feature.",
+    "category_hint": "Feature Request"
+  },
+  {
+    "id": 8,
+    "text": "The API response time is too slow. Our queries take 5+ seconds when they used to take under 1 second.",
+    "category_hint": "Technical"
+  },
+  {
+    "id": 9,
+    "text": "I'd like to upgrade my subscription plan from Basic to Premium. How do I do this?",
+    "category_hint": "Billing"
+  },
+  {
+    "id": 10,
+    "text": "app doesn't work",
+    "category_hint": "Needs Clarification"
+  },
+  {
+    "id": 11,
+    "text": "I was charged for a plan I cancelled last week. I cancelled it on Monday but the charge went through on Wednesday. Please process a refund.",
+    "category_hint": "Billing"
+  },
+  {
+    "id": 12,
+    "text": "Can you add multi-language support? We have users in 15 countries and many request Spanish and French translations.",
+    "category_hint": "Feature Request"
+  },
+  {
+    "id": 13,
+    "text": "I have a feature request: can we get an export-to-CSV button on the dashboard? This would save us hours of manual work.",
+    "category_hint": "Feature Request"
+  },
+  {
+    "id": 14,
+    "text": "The invoice I received shows the wrong amount. My plan costs $99/month but I'm being charged $149. This has been going on for 3 months.",
+    "category_hint": "Billing"
+  },
+  {
+    "id": 15,
+    "text": "I reset my password and now I can't log in with the new password either. The 'Forgot Password' link isn't working.",
+    "category_hint": "Account"
+  },
+  {
+    "id": 16,
+    "text": "The authentication endpoint returns 500 errors intermittently. Sometimes it works, sometimes it doesn't. Very unpredictable.",
+    "category_hint": "Technical"
+  },
+  {
+    "id": 17,
+    "text": "Can I get a refund for my purchase last month? I'm not happy with the product.",
+    "category_hint": "Billing"
+  },
+  {
+    "id": 18,
+    "text": "I forgot my username and need to recover my account. The recovery email asks for my username but I don't remember it.",
+    "category_hint": "Account"
+  },
+  {
+    "id": 19,
+    "text": "Your system is down AGAIN! This is the third outage this week! How is this acceptable?! I need 99.9% uptime!!!",
+    "category_hint": "Technical"
+  },
+  {
+    "id": 20,
+    "text": "Can you add an API endpoint for bulk user imports? We need to migrate 5000 users and doing them one by one is not feasible.",
+    "category_hint": "Feature Request"
+  }
+]

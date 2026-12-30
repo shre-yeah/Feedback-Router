@@ -77,13 +77,12 @@ def get_current_user(
 ) -> User:
     """FastAPI dependency: verify the token and return the logged-in User.
 
-    Add it to an endpoint like:
+    Adding it to an endpoint like:
         @app.post("/classify")
         def classify_ticket(..., current_user: User = Depends(get_current_user)):
 
-    Raises HTTP 401 if the token is missing, invalid, expired, or the user no
-    longer exists.
-    """
+    Raises 401 error if token is missing, or unavailable for whatever reason"""
+
     invalid = HTTPException(
         status_code=status.HTTP_401_UNAUTHORIZED,
         detail="Invalid or expired login. Please sign in again.",

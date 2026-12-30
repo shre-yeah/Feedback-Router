@@ -17,7 +17,7 @@ API_BASE = "http://127.0.0.1:8000"
 st.set_page_config(page_title="Smart Ticket Router", layout="wide")
 
 
-# --- Session state: remembers the login token between button clicks ----------
+# Session state: remembers the login token between button clicks ----------
 if "token" not in st.session_state:
     st.session_state.token = None
     st.session_state.username = None
@@ -159,7 +159,7 @@ def _batch_demo_tab(use_few_shot: bool):
     """Tab UI for classifying all 20 sample tickets in one batch.
 
     Loads sample_tickets.json, classifies all with one click, and displays:
-    - Summary stats (total tickets, total time, avg time per ticket)
+    - Summary stats (total ti ckets, total time, avg time per ticket)
     - Categorization breakdown (categories and priorities assigned)
     - Detailed results table with per-ticket metrics
     - Expandable detail view with full reasoning for each ticket
